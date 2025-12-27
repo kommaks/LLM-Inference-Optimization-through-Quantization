@@ -1,0 +1,20 @@
+[project]
+name = "rl-task-llm-quantization"
+version = "0.1.0"
+description = "RL Training Task: LLM Inference Optimization through Quantization"
+readme = "README.md"
+requires-python = ">=3.12.3"
+dependencies = [
+    "anthropic>=0.67.0",
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.21.0",
+    "python-dotenv>=1.0.0",
+    "torch>=2.0.0",
+    "transformers>=4.30.0",
+    "accelerate>=0.20.0",
+    "sentencepiece>=0.1.99",
+    "bitsandbytes>=0.41.0",
+]
+
+[tool.setuptools]
+py-modules = ["main", "task"]
